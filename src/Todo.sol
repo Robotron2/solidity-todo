@@ -38,4 +38,13 @@ contract Todo {
             }
         }
     }
+
+    function deleteTask(uint8 _id) external {
+        for (uint8 i; i < allTasks.length; i++) {
+            if (allTasks[i].id == _id) {
+                allTasks[i] = allTasks[allTasks.length - 1];
+                allTasks.pop();
+            }
+        }
+    }
 }
