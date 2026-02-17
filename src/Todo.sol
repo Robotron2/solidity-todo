@@ -17,4 +17,8 @@ contract Todo {
         Task memory task = Task({id: todoId, title: _title, isCompleted: false, timeCompleted: 0});
         allTasks.push(task);
     }
+
+    function getAllTasks() external view returns (Task[] memory) {
+        return allTasks;
+    }
 }
